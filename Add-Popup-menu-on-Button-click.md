@@ -56,4 +56,6 @@ now, we need to inflate this menu file on button click.so now write the followin
         showMenu(view);
         }
   
-                                                                                                                     
+
+for more information about menus in android..Go to,  
+https://developer.android.com/guide/topics/ui/menus.html#context-menu                                                                                                                     
