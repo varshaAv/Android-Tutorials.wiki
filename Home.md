@@ -6,4 +6,4 @@
 # Basics
 ***
 
-* Getting started with android programming (Full installation guide)
+* Android dependencies
